@@ -11,4 +11,5 @@ Estudiante de 8vo semestre de Ingeniería de Software. Enfocada en la lógica de
 - **Constante Aprendizaje:** Evolucionando mis habilidades técnicas diariamente mediante proyectos prácticos y resolución de problemas de lógica.
 - **Intereses:** Automatización de procesos, arquitecturas robustas y seguridad en entornos Cloud.
 
-La sintaxis incorrecta es la primera vulnerabilidad de cualquier sistema.—** Misha Glenny**
+La sintaxis incorrecta es la primera vulnerabilidad de cualquier sistema.
+—**Misha Glenny**
