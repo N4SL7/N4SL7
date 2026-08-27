@@ -1,16 +1,14 @@
-## Hi there 👋
+# [N4SL7] // Software Engineering & Backend Architecture
 
-<!--
-**N4SL7/N4SL7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de 8vo semestre de Ingeniería de Software. Enfocada en la lógica del backend, la persistencia de datos y el desarrollo seguro. Llevando la teoría académica a producción mediante código limpio y control de sistemas.
 
-Here are some ideas to get you started:
+## Stack Técnico
+- **Languages:** Python | Java | JavaScript (Node.js).
+- **Frameworks:** Django | React.
+- **Databases:** PostgreSQL | MongoDB.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Enfoque Actual
+- **Constante Aprendizaje:** Evolucionando mis habilidades técnicas diariamente mediante proyectos prácticos y resolución de problemas de lógica.
+- **Intereses:** Automatización de procesos, arquitecturas robustas y seguridad en entornos Cloud.
+
+La sintaxis incorrecta es la primera vulnerabilidad de cualquier sistema.—** Misha Glenny**
